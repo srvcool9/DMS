@@ -1,0 +1,14 @@
+Generic single-database configuration.
+
+
+commands:
+
+| Command                                    | Description                   |
+| ------------------------------------------ | ----------------------------- |  |
+| `alembic revision --autogenerate -m "msg"` | Create a new migration script |
+| `alembic stamp head"`                      | his marks the migration as applied without executing SQL |
+| `alembic upgrade head`                     | Apply all migrations          |
+| `alembic downgrade -1`                     | Rollback last migration       |
+| `alembic history`                          | Show migration history        |
+| `alembic current`                          | Show current DB revision      |
+| `alembic heads`                            | Show the latest migration IDs |
